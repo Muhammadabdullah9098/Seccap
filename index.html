@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECCAP by Abdullah</title>
+    <link rel="shortcut icon" href="https://seccap.dgcs.gos.pk/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        video {
+            position: relative;
+        }
+
+        header {
+            position: absolute;
+            bottom: 570px;
+            left: 100px;
+        }
+
+        header .box1 {
+            position: relative;
+            top: 10px;
+        }
+
+        main {
+            position: absolute;
+            bottom: 300px;
+        }
+
+        header .box1 nav ul {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        header .box1 nav ul li {
+            list-style: none;
+            font-family: "roboto", sans-serif;
+            padding: 20px;
+            position: relative;
+            left: 200px;
+        }
+
+        header .box1 nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        header .box1 nav ul li a:hover {
+            color: rgb(151, 151, 22);
+        }
+
+        header .box1 nav ul h1 {
+            color: white;
+            font-family: "roboto", sans-serif;
+            font-size: 30px;
+            position: relative;
+            left: 90px;
+        }
+
+        header .box1 nav ul button {
+            border-radius: 50px;
+            background: rgb(19, 122, 76);
+            font-size: 16px;
+            color: rgb(255, 255, 255);
+            padding: 10px 22px;
+            outline: none;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            height: 45px;
+            width: 95px;
+            margin-left: 270px;
+        }
+
+        header .box1 nav ul button:hover {
+            background-color: rgb(151, 151, 22);
+        }
+
+        header .box1 nav ul img {
+            position: relative;
+            left: 80px;
+        }
+
+        main article .box2 h1 {
+            margin-left: 27rem;
+            font-size: 50px;
+            font-family: "roboto", sans-serif;
+            color: #ffffff;
+            position: relative;
+            top: 300px;
+        }
+
+        main article .box2 p {
+            color: #ffffff;
+            font-family: "roboto", sans-serif;
+            position: relative;
+            text-align: center;
+            top: 335px;
+            font-size: 23px;
+            margin-left: 390px;
+            line-height: 40px;
+        }
+
+        main article .box3 .a1 button {
+            background-color: black;
+            color: #ffffff;
+            border-radius: 10px;
+            border: 1px solid #ffffff;
+            width: 35%;
+            height: 44px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        main article .box3 .a2 button,
+        .a3 button,
+        .a4 button {
+            background: rgb(19, 122, 76);
+            height: 45px;
+            color: #ffffff;
+            border-radius: 50px;
+            border: none;
+            width: 35%;
+            font-size: 14px;
+        }
+
+        main article .box3 a {
+            position: relative;
+            top: 250px;
+            left: 500px;
+        }
+
+        main article .box3 .a2 {
+            position: relative;
+            top: 267px;
+        }
+
+        main article .box3 .a3 {
+            position: relative;
+            top: 274px;
+        }
+
+        main article .box3 .a4 {
+            position: relative;
+            top: 280px;
+        }
+
+        main article .box3 .a5 button,
+        .a6 button,
+        .a7 button {
+            background-color: #ffffff;
+            color: rgb(19, 122, 76);
+            width: 35%;
+            height: 45px;
+            border-radius: 50px;
+            border: none;
+            font-size: 14px;
+        }
+
+        main article .box3 .a5 button {
+            position: relative;
+            top: 40px;
+        }
+
+        main article .box3 .a6 button {
+            position: relative;
+            top: 48px;
+        }
+
+        main article .box3 .a7 button {
+            position: relative;
+            top: 56px;
+        }
+
+        main article .box3 .a8 button {
+            background-color: blue;
+            color: #ffffff;
+            border-radius: 50px;
+            border: 1px solid green;
+            font-size: 14px;
+            width: 35%;
+            height: 55px;
+            position: relative;
+            top: 75px;
+            font-weight: bold;
+        }
+
+        main article .box3 .a1 button,
+        .a2 button,
+        .a3 button,
+        .a4 button,
+        .a5 button,
+        .a6 button,
+        .a7 button,
+        .a8 button {
+            cursor: pointer;
+            transition: 0.5s ease;
+        }
+
+        main article .box3 .a2 button:hover {
+            background-color: rgb(151, 151, 22);
+        }
+
+        main article .box3 .a3 button:hover {
+            background-color: rgb(151, 151, 22);
+        }
+
+        main article .box3 .a4 button:hover {
+            background-color: rgb(151, 151, 22);
+        }
+
+        main article .box3 {
+            position: relative;
+            top: 110px;
+        }
+
+        main article .box3 .a5 button:hover {
+            background-color: rgb(151, 151, 22);
+            color: #ffffff;
+        }
+
+        main article .box3 .a6 button:hover {
+            background-color: rgb(151, 151, 22);
+            color: #ffffff;
+        }
+
+        main article .box3 .a7 button:hover {
+            background-color: rgb(151, 151, 22);
+            color: #ffffff;
+        }
+
+        header {
+            position: fixed;
+            top: 0px;
+            z-index: 1;
+        }
+
+        .box4 {
+            background-color: rgb(69, 10, 10);
+            height: 80px;
+            position: relative;
+            bottom: 4px;
+        }
+
+        .box4 .box6 {
+            background-color: rgb(69, 10, 10);
+            height: 80px;
+            display: inline-block;
+            position: relative;
+            left: 500px;
+        }
+
+        .box4 .box6 marquee {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: 2px;
+            font-family: "roboto", sans-serif;
+            margin-top: 28px;
+        }
+
+        .box5 {
+            height: 500px;
+        }
+
+        .p1 {
+            margin-left: 500px;
+            margin-top: 30px;
+            font-size: 22px;
+            color: rgb(19, 122, 76);
+            font-family: "roboto", sans-serif;
+        }
+
+        .p2 {
+            margin-left: 500px;
+            font-size: 19px;
+            font-family: "roboto", sans-serif;
+            margin-top: 7px;
+        }
+
+        .p3 {
+            margin-left: 500px;
+            font-family: "roboto", sans-serif;
+            margin-top: -252px;
+            font-size: 14px;
+            color: rgb(65, 55, 81);
+            line-height: 1.625;
+        }
+
+        .box7 {
+            width: 18rem;
+            background-color: rgb(255, 255, 255);
+            height: 280px;
+            border-radius: 300px;
+            position: relative;
+            left: 100px;
+            top: -54px;
+            box-shadow: 5px 5px 10px 10px rgb(238, 236, 236);
+        }
+
+        .box7 img {
+            border-radius: 9999px;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .box8 {
+            height: 800px;
+            background: url("data:image/jpeg;base64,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");
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 28px;
+            margin-bottom: -45px;
+        }
+
+        .box9,
+        .box10,
+        .box11 {
+            background: rgb(255, 255, 255);
+            border-radius: 10px;
+            height: 300px;
+            width: 27%;
+            margin-top: 130px;
+            cursor: pointer;
+            transition: 0.3s ease-out;
+        }
+
+        .h1 {
+            position: relative;
+            bottom: 600px;
+            font-size: 40px;
+            color: #ffffff;
+            font-family: "roboto", sans-serif;
+            text-align: center;
+        }
+
+        .box9:hover {
+            transform: scale(1.1);
+        }
+
+        .box10:hover {
+            transform: scale(1.1);
+        }
+
+        .box11:hover {
+            transform: scale(1.1);
+        }
+
+        .box9 img {
+            height: 160px;
+            width: 160px;
+            position: relative;
+            left: 100px;
+            top: 30px;
+        }
+
+        .box9 h1 {
+            font-size: 16px;
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 40px;
+            left: 100px;
+        }
+
+        .box9 p {
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 60px;
+            left: 43px;
+        }
+
+        .box10 img {
+            height: 160px;
+            width: 160px;
+            position: relative;
+            left: 100px;
+            top: 30px;
+        }
+
+        .box10 h1 {
+            font-size: 16px;
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 40px;
+            left: 100px;
+        }
+
+        .box10 p {
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 60px;
+            left: 43px;
+        }
+
+        .box11 img {
+            height: 160px;
+            width: 160px;
+            position: relative;
+            left: 100px;
+            top: 30px;
+        }
+
+        .box11 h1 {
+            font-size: 16px;
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 40px;
+            left: 70px;
+        }
+
+        .box11 p {
+            font-family: "roboto", sans-serif;
+            position: relative;
+            top: 60px;
+            left: 68px;
+        }
+
+        footer img {
+            cursor: pointer;
+            margin-bottom: -4px;
+        }
+    </style>
+</head>
+
+<body>
+    <video autoplay muted loop src="https://seccap.dgcs.gos.pk/static/media/v2.50a77f0ca4aa9b872976.mp4"></video>
+    <header>
+        <div class="box1">
+            <nav>
+                <ul>
+                    <img src="https://seccap.dgcs.gos.pk/images/logo_white.png" alt="">
+                    <h1>SECCAP</h1>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="https://seccap.dgcs.gos.pk/#/about-us">Admission Policy</a></li>
+                    <li><a href="https://seccap.dgcs.gos.pk/#/colleges">Colleges</a></li>
+                    <li><a href="https://seccap.dgcs.gos.pk/#/status">Check Status</a></li>
+                    <li><a href="https://seccap.dgcs.gos.pk/#/cut-off">Cut Off</a></li>
+                    <a href="https://seccap.dgcs.gos.pk/#/signin"><button>Sign In</button></a>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <article>
+            <div class="box2">
+                <h1>Welcome to SECCAP</h1>
+                <p>Sindh Electronic Centralized College Admission<br>Program 2025-26</p>
+            </div>
+            <div class="box3">
+                <a href="https://seccap.dgcs.gos.pk/#/login" class="a1"><button>SECCAP FORUM</button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/student-attendance" class="a2"><button>CHECK ATTENDANCE</button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/student-card" class="a3"><button>GET DIGITAL COLLEGE ID CARD</button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/apply-online" class="a4"><button>Apply Online ></button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/o-level" class="a5"><button>Apply Online (For O Level Students) ></button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/seccap-result" class="a6"><button>CHECK SECCAP RESULT ></button></a>
+                <br>
+                <a href="https://seccap.dgcs.gos.pk/#/claim" class="a7"><button>Claim College ></button></a>
+                <br>
+                <a href="https://www.facebook.com/groups/1007924619869977/?_rdc=1&_rdr#" class="a8"><button>CHECK OUR FACEBOOK GROUP</button></a>
+            </div>
+        </article>
+    </main>
+    <div class="box4">
+        <span class="box6">
+            <marquee behavior="" direction="right">Last Date to Apply - August 8, 2025
+            </marquee>
+        </span>
+    </div>
+
+    <div class="box5">
+        <h1 class="p1">Message from the Director General Colleges, Sindh</h1>
+        <h1 class="p2">Chairman SECCAP</h1>
+        <div class="box7">
+            <img src="https://seccap.dgcs.gos.pk/static/media/dg_colleges.3ea9e38e258b487b9dd3.jpeg" alt="">
+        </div>
+        <p class="p3">
+            We are pleased to share that the admission process is progressing successfully this year. With a significant
+            rise in<br> the number of applications, it is evident that the admission policy—carefully planned and
+            efficiently implemented<br> under the guidance of the Honorable Secretary College Education and the Minister
+            for College Education—is<br> yielding positive results.
+            <br>
+            <br>
+            We urge all students to promptly confirm their admissions. Please note that the merit list has been
+            finalized and<br> will remain unchanged. Transparency, fairness, and discipline will continue to guide the
+            entire process.
+            <br>
+            <br>
+            If a student fails to confirm their admission on time, their seat will be allotted to new incoming students
+            in the next<br> phase. No complaints will be entertained thereafter. The merit list will remain unchanged
+            and strictly upheld.
+            <br>
+            <br>
+            We thank you for your trust in public colleges and look forward to welcoming you to a productive
+            academic<br> journey.
+            <br>
+            <br>
+            Best regards,<br>
+            Dr. Navaid<br>
+            Director General Colleges Sindh
+        </p>
+    </div>
+    <section>
+        <div class="box8">
+            <div class="box9">
+                <img src="https://seccap.dgcs.gos.pk/static/media/team1.5ade44dac1afb7d6dc79.jpg" alt="">
+                <h1>Syed Sardar Ali Shah</h1>
+                <p>Our Honourable Minister of Education</p>
+            </div>
+            <div class="box10">
+                <img src="https://seccap.dgcs.gos.pk/static/media/shahab-qamar-ansari.47350ef0286745930814.jpeg" alt="">
+                <h1>Shahab Qamar Ansari</h1>
+                <p>Secretary College Education Department</p>
+            </div>
+            <div class="box11">
+                <img src="https://seccap.dgcs.gos.pk/static/media/dg_colleges.3ea9e38e258b487b9dd3.jpeg" alt="">
+                <h1>Prof. Dr. Navaid Rab Siddique</h1>
+                <p>Director General Colleges Sindh</p>
+            </div>
+        </div>
+        <h1 class="h1">Our Visionary Leaders</h1>
+    </section>
+
+    <footer>
+        <img src="./assets/media/images/footer.png" alt="">
+    </footer>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>
